@@ -7,7 +7,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
         <div className="flex flex-col gap-3">
           <p className="font-serif text-2xl font-bold">
-            HOME<span className="text-gold">HEAVEN</span>
+            Furnish<span className="text-gold">Fusion</span>
           </p>
           <p className="text-sm leading-relaxed text-primary-foreground/75">
             Premium furniture, crafted for Indian homes. Delivered and assembled across 500+ cities.
@@ -29,7 +29,7 @@ export function SiteFooter() {
         </div>
       </div>
       <p className="border-t border-primary-foreground/10 py-4 text-center text-xs text-primary-foreground/60">
-        © 2026 HOMEHEAVEN Furnishings Pvt. Ltd. Product photography via Unsplash.
+        © 2026 FurnishFusion Furnishings Pvt. Ltd. Product photography via Unsplash.
       </p>
     </footer>
   )

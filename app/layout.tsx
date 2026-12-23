@@ -10,9 +10,9 @@ const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-dm-sans' })
 const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair' })
 
 export const metadata: Metadata = {
-  title: 'HOMEHEAVEN — Premium Furniture Online in India',
+  title: 'FurnishFusion — Premium Furniture Online in India',
   description:
-    'Shop premium sofas, beds, chairs, tables and wardrobes at HOMEHEAVEN. Free delivery above ₹25,000, easy EMI, UPI, card and Cash on Delivery.',
+    'Shop premium sofas, beds, chairs, tables and wardrobes at FurnishFusion. Free delivery above ₹25,000, easy EMI, UPI, card and Cash on Delivery.',
   generator: 'v0.app',
 }
 

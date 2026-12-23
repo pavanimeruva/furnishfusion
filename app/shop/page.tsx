@@ -2,7 +2,7 @@ import { Suspense } from 'react'
 import type { Metadata } from 'next'
 import { ShopBrowser } from '@/components/shop-browser'
 
-export const metadata: Metadata = { title: 'Shop All Furniture — HOMEHEAVEN' }
+export const metadata: Metadata = { title: 'Shop All Furniture — FurnishFusion' }
 
 export default function ShopPage() {
   return (

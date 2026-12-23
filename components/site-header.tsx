@@ -21,8 +21,8 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 bg-primary text-primary-foreground shadow-sm">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-3 px-4 py-3 md:flex-nowrap">
-        <Link href="/" className="font-serif text-2xl font-bold tracking-wide" aria-label="HOMEHEAVEN home">
-          HOME<span className="text-gold">HEAVEN</span>
+        <Link href="/" className="font-serif text-2xl font-bold tracking-wide" aria-label="FurnishFusion home">
+          Furnish<span className="text-gold">Fusion</span>
         </Link>
 
         <form onSubmit={submit} role="search" className="order-last flex w-full md:order-none md:flex-1">

@@ -35,7 +35,7 @@ type StoreState = {
 }
 
 const initialState: StoreState = { cart: [], wishlist: [], addresses: [], selectedAddressId: null, lastOrder: null }
-const STORAGE_KEY = 'homeheaven-store-v1'
+const STORAGE_KEY = 'furnishfusion-store-v1'
 export const MAX_QTY = 5
 
 type StoreContextValue = StoreState & {
@@ -140,7 +140,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     const address = state.addresses.find((a) => a.id === state.selectedAddressId)
     if (!address || cartItems.length === 0) return null
     const order: Order = {
-      id: `HH${Date.now().toString().slice(-8)}`,
+      id: `FF${Date.now().toString().slice(-8)}`,
       placedAt: new Date().toISOString(),
       items: cartItems,
       address,

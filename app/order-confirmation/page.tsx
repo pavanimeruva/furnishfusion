@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { OrderConfirmation } from '@/components/order-confirmation'
 
-export const metadata: Metadata = { title: 'Order Confirmed — HOMEHEAVEN' }
+export const metadata: Metadata = { title: 'Order Confirmed — FurnishFusion' }
 
 export default function OrderConfirmationPage() {
   return (

@@ -5,7 +5,7 @@ import { ProductCard } from '@/components/product-card'
 
 const PROMISES = [
   { icon: Truck, title: 'Free delivery', text: 'On orders above ₹25,000' },
-  { icon: Wrench, title: 'Free assembly', text: 'By trained HOMEHEAVEN experts' },
+  { icon: Wrench, title: 'Free assembly', text: 'By trained FurnishFusion experts' },
   { icon: ShieldCheck, title: '3-year warranty', text: 'On all solid-wood furniture' },
   { icon: BadgeIndianRupee, title: 'Pay your way', text: 'UPI, cards or Cash on Delivery' },
 ]
@@ -21,7 +21,7 @@ export default function HomePage() {
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-20 md:py-32">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-gold">The Festive Home Edit</p>
           <h1 className="max-w-2xl text-balance font-serif text-4xl font-bold leading-tight md:text-6xl">
-            Furniture that turns a house into heaven.
+            Where comfort and craft fuse beautifully.
           </h1>
           <p className="max-w-xl text-pretty leading-relaxed text-primary-foreground/80 md:text-lg">
             Handpicked sofas, beds, chairs, tables and wardrobes in warm woods and rich fabrics. Up to 30% off, with free
