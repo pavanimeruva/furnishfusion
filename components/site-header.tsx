@@ -3,9 +3,10 @@
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
-import { Heart, MapPin, Search, ShoppingBag } from 'lucide-react'
+import { Heart, Search, ShoppingBag } from 'lucide-react'
 import { CATEGORIES } from '@/lib/products'
 import { useStore } from '@/components/store-provider'
+import { AccountMenu } from '@/components/account-menu'
 
 export function SiteHeader() {
   const router = useRouter()
@@ -47,10 +48,7 @@ export function SiteHeader() {
         </form>
 
         <nav aria-label="Account" className="ml-auto flex items-center gap-5 md:ml-0">
-          <Link href="/checkout" className="hidden items-center gap-1 text-sm lg:flex">
-            <MapPin className="size-4 text-gold" aria-hidden="true" />
-            <span>Deliver to India</span>
-          </Link>
+          <AccountMenu />
           <Link href="/wishlist" className="relative flex items-center gap-1 text-sm" aria-label={`Wishlist, ${wishlist.length} items`}>
             <Heart className="size-5" aria-hidden="true" />
             <span className="hidden sm:inline">Wishlist</span>
